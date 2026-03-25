@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Counter App</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+margin-top:100px;
+background:#f4f4f4;
+}
+
+.counter-box{
+background:white;
+padding:30px;
+width:250px;
+margin:auto;
+box-shadow:0 0 10px gray;
+border-radius:10px;
+}
+
+button{
+padding:10px 15px;
+margin:5px;
+font-size:16px;
+}
+
+#count{
+font-size:40px;
+margin:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="counter-box">
+
+<h2>Click Counter</h2>
+
+<div id="count">0</div>
+
+<button onclick="increase()">Increase</button>
+<button onclick="decrease()">Decrease</button>
+<button onclick="reset()">Reset</button>
+
+</div>
+
+<script>
+
+let count = 0;
+
+function increase(){
+count++;
+document.getElementById("count").innerText = count;
+}
+
+function decrease(){
+count--;
+document.getElementById("count").innerText = count;
+}
+
+function reset(){
+count = 0;
+document.getElementById("count").innerText = count;
+}
+
+</script>
+
+</body>
+</html>
